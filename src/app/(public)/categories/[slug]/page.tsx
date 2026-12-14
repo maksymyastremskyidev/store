@@ -235,7 +235,7 @@ export default function Page() {
 
           <div className="relative">
             <select
-              value={searchParams.get("sort") || "created-new-old"}
+              value={searchParams.get("sort") || "newest"}
               onChange={(event) => changeSort(event.target.value)}
               className="peer cursor-pointer border-b border-[#1a1a1a] pr-4 whitespace-nowrap focus:outline-none"
             >
